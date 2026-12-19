@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a seat | Paint It Easy Creative Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html" aria-label="Paint It Easy home">PIE<small>paint it easy</small></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">Menu</button><nav class="nav" aria-label="Main"><a href="index.html"><span class="ic" aria-hidden="true">✋</span>Home</a><a href="workshops.html"><span class="ic" aria-hidden="true">✦</span>Workshops</a><a href="about.html"><span class="ic" aria-hidden="true">♛</span>About us</a><a href="register.html" class=on aria-current=page><span class="ic" aria-hidden="true">◉</span>Book a seat</a><a href="contact.html"><span class="ic" aria-hidden="true">✉</span>Contact</a></nav></header><main id="main"><section class="wrap narrow"><h1 class="h-page">Book your seat</h1>
+<div class="note good hidden" id="okBox" role="status"><h2>You are in!</h2><p>Your booking was saved in this browser (demo). The full version saves it to MySQL.</p><a class="btn" href="workshops.html">Back to workshops</a></div>
+<form id="regForm" novalidate>
+<label>Full name<input name="name" required minlength="2" maxlength="100" autocomplete="name"><em class="err"></em></label>
+<label>Email<input type="email" name="email" required autocomplete="email"><em class="err"></em></label>
+<label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"><em class="err"></em></label>
+<label>Workshop date<select name="session" required><option value="">Choose a workshop and date</option><option value="1">Paint your pet, 10 Jan 2027, 15:00 </option><option value="2">Neon night painting, 15 Jan 2027, 19:00 </option><option value="3">Make your own plant pot, 17 Jan 2027, 11:00 </option><option value="4">Pasta bowls on the wheel, 20 Jan 2027, 18:00 </option><option value="5">Tote bag and mug painting, 24 Jan 2027, 14:00 </option><option value="6">Little artists Saturday, 25 Jan 2027, 11:00 </option></select><em class="err"></em></label>
+<fieldset><legend>Age group</legend><label class="inline"><input type="radio" name="age" value="Under 12"> Under 12</label><label class="inline"><input type="radio" name="age" value="12-17"> 12-17</label><label class="inline"><input type="radio" name="age" value="18+" checked> 18+</label></fieldset>
+<label>Seats<input type="number" name="n" min="1" max="8" value="1"><em class="err"></em></label>
+<label>Comment (optional)<textarea name="comment" rows="3" maxlength="500"></textarea></label>
+<label class="inline"><input type="checkbox" name="agree" required> I agree to the studio rules and cancellation policy.</label>
+<button class="btn" type="submit">Book my seat</button></form></section></main><footer class="foot"><div><strong class="logo-s">PIE</strong><p>A space for all things creative. Painting, ceramics and crafts for all ages and every level.</p></div>
+<div><h3>Pages</h3><a href="workshops.html">Workshops</a><a href="about.html">About us</a><a href="register.html">Book a seat</a><a href="contact.html">Contact</a></div>
+<div><h3>Visit</h3><p>12 Abay Avenue, Almaty<br>Daily 10:00 to 21:00<br>hello@paintiteasy.example</p></div>
+<p class="copy">&copy; 2026 Paint It Easy Creative Studio. Student project, Web-programming exam. Static demo: the PHP/MySQL version runs on a local server.</p></footer>
+<aside class="toast" id="toast"><button aria-label="Close" id="toastX">×</button><a href="register.html"><b>Book now for the next workshop</b><span>Painting, ceramics &amp; coffee in Almaty!</span></a></aside>
+<script src="js/main.js"></script></body></html>
